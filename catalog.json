@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-30T04:26:54Z",
+  "generated_at": "2026-12-01T01:50:43Z",
   "tools": [
     {
       "id": "cip-data",
@@ -133,5 +133,19 @@
       "size": 697
     }
   ],
-  "testing_versions": []
+  "testing_versions": [
+    {
+      "id": "pkg-sched",
+      "name": "包装排产",
+      "category": "gui",
+      "version": "0.63.1",
+      "entry": "Tool_Package_Scheduling.exe",
+      "schedulable": false,
+      "dev_only": false,
+      "timeout_minutes": 30,
+      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/pkg-sched-v0.63.1/pkg-sched-0.63.1.zip",
+      "sha256": "90e78f0a3657ba235ac74500ec2e2ba5d4774a45a107dd43640e53a2583d0c34",
+      "size": 37682475
+    }
+  ]
 }
