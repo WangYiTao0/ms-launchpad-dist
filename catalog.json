@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-02T05:33:24Z",
+  "generated_at": "2026-12-02T08:04:40Z",
   "tools": [
     {
       "id": "cip-data",
@@ -19,14 +19,14 @@
       "id": "costcalc",
       "name": "成本计算与 ECO",
       "category": "gui",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "entry": "Tool_CostCalc.exe",
       "schedulable": false,
-      "dev_only": false,
+      "dev_only": true,
       "timeout_minutes": 30,
-      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/costcalc-v0.2.1/costcalc-0.2.1.zip",
-      "sha256": "b4cc291feb6c449d64b375ff17b1c0cac58befe2163afb67798dca05264b9f89",
-      "size": 13811968
+      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/costcalc-v0.2.2/costcalc-0.2.2.zip",
+      "sha256": "bb02ff06368a8bc6b45d539a34803879083810e618bf3f8d756849a49ff6acc4",
+      "size": 13829410
     },
     {
       "id": "counter",
@@ -110,14 +110,14 @@
       "id": "quote-history",
       "name": "报价历史",
       "category": "gui",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "entry": "Tool_QuoteHistory.exe",
       "schedulable": false,
-      "dev_only": false,
+      "dev_only": true,
       "timeout_minutes": 30,
-      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/quote-history-v0.2.0/quote-history-0.2.0.zip",
-      "sha256": "6672be72e57bd6990590001905987bdb87d0830dc47538db418a0cab90fe893e",
-      "size": 13745880
+      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/quote-history-v0.2.1/quote-history-0.2.1.zip",
+      "sha256": "a5187b88f36ca9ab5af807de19d487ea1c98f1aa7f35d7000e0692202f4ee0a9",
+      "size": 13765442
     },
     {
       "id": "showcase",
