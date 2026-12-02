@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-01T12:23:39Z",
+  "generated_at": "2026-12-02T02:58:46Z",
   "tools": [
     {
       "id": "cip-data",
@@ -133,5 +133,19 @@
       "size": 697
     }
   ],
-  "testing_versions": []
+  "testing_versions": [
+    {
+      "id": "mudata",
+      "name": "MU数据更新",
+      "category": "etl",
+      "version": "0.1.0",
+      "entry": "mudata.exe",
+      "schedulable": false,
+      "dev_only": false,
+      "timeout_minutes": 30,
+      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/mudata-v0.1.0/mudata-0.1.0.zip",
+      "sha256": "bb1162c5afe5cfb4a6e3c8d8cf1cf758f2eefe1792adbda3cd97dea53b879685",
+      "size": 64306640
+    }
+  ]
 }
