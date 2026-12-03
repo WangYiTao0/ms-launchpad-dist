@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-03T02:57:22Z",
+  "generated_at": "2026-12-03T07:06:49Z",
   "tools": [
     {
       "id": "cip-data",
@@ -157,6 +157,19 @@
       "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/smoke-v1.0.1/smoke-v1.0.1.zip",
       "sha256": "04089877bb2855b385740177db6f85c92c1517956cb8234aae128acaf5536467",
       "size": 697
+    },
+    {
+      "id": "time-flow",
+      "name": "排产时间流 (TimeFlow)",
+      "category": "gui",
+      "version": "1.0.4",
+      "entry": "Tool_TimeFlow.exe",
+      "schedulable": false,
+      "dev_only": false,
+      "timeout_minutes": 30,
+      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/time-flow-v1.0.4/time-flow-1.0.4.zip",
+      "sha256": "7ce0ed8e9fe16c348b80124c06fb8216293fd1cb92f105476df33417c41c8853",
+      "size": 34609790
     }
   ],
   "testing_versions": []
