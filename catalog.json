@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-03T09:01:33Z",
+  "generated_at": "2026-12-03T10:27:33Z",
   "tools": [
     {
       "id": "cip-data",
@@ -162,34 +162,6 @@
       "id": "time-flow",
       "name": "排产时间流 (TimeFlow)",
       "category": "gui",
-      "version": "1.0.4",
-      "entry": "Tool_TimeFlow.exe",
-      "schedulable": false,
-      "dev_only": false,
-      "timeout_minutes": 30,
-      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/time-flow-v1.0.4/time-flow-1.0.4.zip",
-      "sha256": "7ce0ed8e9fe16c348b80124c06fb8216293fd1cb92f105476df33417c41c8853",
-      "size": 34609790
-    }
-  ],
-  "testing_versions": [
-    {
-      "id": "pkg-sched",
-      "name": "包装排产",
-      "category": "gui",
-      "version": "0.68.0",
-      "entry": "Tool_Package_Scheduling.exe",
-      "schedulable": false,
-      "dev_only": false,
-      "timeout_minutes": 30,
-      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/pkg-sched-v0.68.0/pkg-sched-0.68.0.zip",
-      "sha256": "7832cf10e7704bd2e1b9ae14e1e56284ebd67841eb97c28fefdb32eddfd01565",
-      "size": 37895962
-    },
-    {
-      "id": "time-flow",
-      "name": "排产时间流 (TimeFlow)",
-      "category": "gui",
       "version": "1.1.0",
       "entry": "Tool_TimeFlow.exe",
       "schedulable": false,
@@ -198,6 +170,21 @@
       "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/time-flow-v1.1.0/time-flow-1.1.0.zip",
       "sha256": "57f6dc055ddd99eaf333ae82e1fb8f44646afa6ddd750f955c5bc42b7bbee996",
       "size": 34628960
+    }
+  ],
+  "testing_versions": [
+    {
+      "id": "pkg-sched",
+      "name": "包装排产",
+      "category": "gui",
+      "version": "0.68.2",
+      "entry": "Tool_Package_Scheduling.exe",
+      "schedulable": false,
+      "dev_only": false,
+      "timeout_minutes": 30,
+      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/pkg-sched-v0.68.2/pkg-sched-0.68.2.zip",
+      "sha256": "60b95134e5f249e3fcb17b1db58a6549281a46cdf73c2bd1aaa9a26af3dfbf76",
+      "size": 37897871
     }
   ]
 }
