@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-04T10:07:11Z",
+  "generated_at": "2026-12-04T10:07:48Z",
   "tools": [
     {
       "id": "cip-data",
@@ -162,14 +162,14 @@
       "id": "time-flow",
       "name": "排产时间流 (TimeFlow)",
       "category": "gui",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "entry": "Tool_TimeFlow.exe",
       "schedulable": false,
       "dev_only": false,
       "timeout_minutes": 30,
-      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/time-flow-v1.1.0/time-flow-1.1.0.zip",
-      "sha256": "57f6dc055ddd99eaf333ae82e1fb8f44646afa6ddd750f955c5bc42b7bbee996",
-      "size": 34628960
+      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/time-flow-v1.1.1/time-flow-1.1.1.zip",
+      "sha256": "b7f42a75eb1f4c38ee1702ca4d3e16551601846906e293384af43df45eb3c11c",
+      "size": 34656266
     }
   ],
   "testing_versions": [
@@ -185,19 +185,6 @@
       "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/pkg-sched-v0.70.4/pkg-sched-0.70.4.zip",
       "sha256": "c95789f75f45176b52cb2322690579f4a1492d73edfcbac9283831ae8324ac7c",
       "size": 37951001
-    },
-    {
-      "id": "time-flow",
-      "name": "排产时间流 (TimeFlow)",
-      "category": "gui",
-      "version": "1.1.1",
-      "entry": "Tool_TimeFlow.exe",
-      "schedulable": false,
-      "dev_only": false,
-      "timeout_minutes": 30,
-      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/time-flow-v1.1.1/time-flow-1.1.1.zip",
-      "sha256": "b7f42a75eb1f4c38ee1702ca4d3e16551601846906e293384af43df45eb3c11c",
-      "size": 34656266
     }
   ]
 }
