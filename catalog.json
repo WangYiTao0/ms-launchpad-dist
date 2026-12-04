@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-04T16:14:55Z",
+  "generated_at": "2026-12-04T17:08:07Z",
   "tools": [
     {
       "id": "cip-data",
@@ -66,19 +66,6 @@
       "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/ledata-v0.2.1/ledata-0.2.1.zip",
       "sha256": "00a130439ed8c984f00569737f8cb6204634609f617ab7db4ec5e07a8611a236",
       "size": 64386569
-    },
-    {
-      "id": "ms-relay",
-      "name": "ms-relay 远程执行端（测试工具）",
-      "category": "gui",
-      "version": "0.2.2",
-      "entry": "ms-relay.exe",
-      "schedulable": false,
-      "dev_only": true,
-      "timeout_minutes": 30,
-      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/ms-relay-v0.2.2/ms-relay-0.2.2.zip",
-      "sha256": "2a50bdac53e2a40c14c53f340ffa92a82b0e17c06cf8a01715e77a722ab67770",
-      "size": 13175814
     },
     {
       "id": "mudata",
