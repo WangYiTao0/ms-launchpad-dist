@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-04T10:06:34Z",
+  "generated_at": "2026-12-04T10:07:11Z",
   "tools": [
     {
       "id": "cip-data",
@@ -84,14 +84,14 @@
       "id": "mudata",
       "name": "MU数据更新",
       "category": "etl",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "entry": "mudata.exe",
       "schedulable": false,
       "dev_only": false,
       "timeout_minutes": 30,
-      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/mudata-v0.2.0/mudata-0.2.0.zip",
-      "sha256": "5651d658cdbc688cdd4d1448ac11b81b21cb39b8b7e18cab6247561b60c6c224",
-      "size": 64311952
+      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/mudata-v0.2.1/mudata-0.2.1.zip",
+      "sha256": "48e7a00e0d2352c07728298a24b9621cddebbf39afa076559683479bc4978d15",
+      "size": 64321743
     },
     {
       "id": "pkg-sched",
@@ -173,19 +173,6 @@
     }
   ],
   "testing_versions": [
-    {
-      "id": "mudata",
-      "name": "MU数据更新",
-      "category": "etl",
-      "version": "0.2.1",
-      "entry": "mudata.exe",
-      "schedulable": false,
-      "dev_only": false,
-      "timeout_minutes": 30,
-      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/mudata-v0.2.1/mudata-0.2.1.zip",
-      "sha256": "48e7a00e0d2352c07728298a24b9621cddebbf39afa076559683479bc4978d15",
-      "size": 64321743
-    },
     {
       "id": "pkg-sched",
       "name": "包装排产",
