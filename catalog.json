@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-06T03:27:28Z",
+  "generated_at": "2026-12-06T03:28:01Z",
   "tools": [
     {
       "id": "cip-data",
       "name": "CIP 数据工具（快照·ETL·体检）",
       "category": "etl",
-      "version": "1.1.1",
+      "version": "1.1.4",
       "entry": "Tool_CIPData.exe",
       "schedulable": false,
       "dev_only": false,
       "timeout_minutes": 30,
-      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/cip-data-v1.1.1/cip-data-1.1.1.zip",
-      "sha256": "23ecc6dd703ca399e34ef6d7196497de2246e83a651218afafd3031be5f09605",
-      "size": 48000123
+      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/cip-data-v1.1.4/cip-data-1.1.4.zip",
+      "sha256": "a44103d1a7a06b5d4850edcb1a567cabda138180177b40c8e4181025eb3e643a",
+      "size": 47954963
     },
     {
       "id": "costcalc",
@@ -160,19 +160,6 @@
     }
   ],
   "testing_versions": [
-    {
-      "id": "cip-data",
-      "name": "CIP 数据工具（快照·ETL·体检）",
-      "category": "etl",
-      "version": "1.1.4",
-      "entry": "Tool_CIPData.exe",
-      "schedulable": false,
-      "dev_only": false,
-      "timeout_minutes": 30,
-      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/cip-data-v1.1.4/cip-data-1.1.4.zip",
-      "sha256": "a44103d1a7a06b5d4850edcb1a567cabda138180177b40c8e4181025eb3e643a",
-      "size": 47954963
-    },
     {
       "id": "time-flow",
       "name": "排产时间流 (TimeFlow)",
