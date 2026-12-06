@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-05T21:23:09Z",
+  "generated_at": "2026-12-06T03:27:28Z",
   "tools": [
     {
       "id": "cip-data",
@@ -84,14 +84,14 @@
       "id": "pkg-sched",
       "name": "包装排产",
       "category": "gui",
-      "version": "0.72.0",
+      "version": "0.72.1",
       "entry": "Tool_Package_Scheduling.exe",
       "schedulable": false,
       "dev_only": false,
       "timeout_minutes": 30,
-      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/pkg-sched-v0.72.0/pkg-sched-0.72.0.zip",
-      "sha256": "62ee2ed0759dd82002a77bedc04a42b5caf5619c1e02eb892efc465b05ff16c5",
-      "size": 41392053
+      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/pkg-sched-v0.72.1/pkg-sched-0.72.1.zip",
+      "sha256": "fd7b89320c45607ecb3f081918735a8a35b04e44b3dfa4049bf89b185b1d4216",
+      "size": 41522263
     },
     {
       "id": "pqpr",
@@ -172,19 +172,6 @@
       "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/cip-data-v1.1.4/cip-data-1.1.4.zip",
       "sha256": "a44103d1a7a06b5d4850edcb1a567cabda138180177b40c8e4181025eb3e643a",
       "size": 47954963
-    },
-    {
-      "id": "pkg-sched",
-      "name": "包装排产",
-      "category": "gui",
-      "version": "0.72.1",
-      "entry": "Tool_Package_Scheduling.exe",
-      "schedulable": false,
-      "dev_only": false,
-      "timeout_minutes": 30,
-      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/pkg-sched-v0.72.1/pkg-sched-0.72.1.zip",
-      "sha256": "fd7b89320c45607ecb3f081918735a8a35b04e44b3dfa4049bf89b185b1d4216",
-      "size": 41522263
     },
     {
       "id": "time-flow",
