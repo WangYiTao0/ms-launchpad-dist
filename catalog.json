@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-07T12:00:47Z",
+  "generated_at": "2026-12-07T12:28:27Z",
   "tools": [
     {
       "id": "cip-data",
@@ -164,14 +164,14 @@
       "id": "ledata",
       "name": "LE数据更新",
       "category": "etl",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "entry": "ledata.exe",
       "schedulable": false,
       "dev_only": false,
       "timeout_minutes": 30,
-      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/ledata-v0.3.0/ledata-0.3.0.zip",
-      "sha256": "658acc593bdba6646b87ac521157d72ee268d3aa2e2c1783b5ded9887b33ac5d",
-      "size": 64401717
+      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/ledata-v0.3.1/ledata-0.3.1.zip",
+      "sha256": "886763bb595c65424da774befa25c8b0231f5456900318a702593b0ca7eab7bc",
+      "size": 64403347
     }
   ]
 }
