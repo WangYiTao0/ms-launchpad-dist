@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-07T12:28:27Z",
+  "generated_at": "2026-12-07T12:57:58Z",
   "tools": [
     {
       "id": "cip-data",
@@ -58,14 +58,14 @@
       "id": "ledata",
       "name": "LE数据更新",
       "category": "etl",
-      "version": "0.2.1",
+      "version": "0.3.1",
       "entry": "ledata.exe",
       "schedulable": false,
       "dev_only": false,
       "timeout_minutes": 30,
-      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/ledata-v0.2.1/ledata-0.2.1.zip",
-      "sha256": "00a130439ed8c984f00569737f8cb6204634609f617ab7db4ec5e07a8611a236",
-      "size": 64386569
+      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/ledata-v0.3.1/ledata-0.3.1.zip",
+      "sha256": "886763bb595c65424da774befa25c8b0231f5456900318a702593b0ca7eab7bc",
+      "size": 64403347
     },
     {
       "id": "mudata",
@@ -159,19 +159,5 @@
       "size": 34667680
     }
   ],
-  "testing_versions": [
-    {
-      "id": "ledata",
-      "name": "LE数据更新",
-      "category": "etl",
-      "version": "0.3.1",
-      "entry": "ledata.exe",
-      "schedulable": false,
-      "dev_only": false,
-      "timeout_minutes": 30,
-      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/ledata-v0.3.1/ledata-0.3.1.zip",
-      "sha256": "886763bb595c65424da774befa25c8b0231f5456900318a702593b0ca7eab7bc",
-      "size": 64403347
-    }
-  ]
+  "testing_versions": []
 }
