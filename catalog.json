@@ -1,136 +1,136 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-07T22:54:23Z",
+  "generated_at": "2026-12-08T01:46:39Z",
   "tools": [
     {
       "id": "cip-data",
       "name": "CIP 数据工具（快照·ETL·体检）",
       "category": "etl",
-      "version": "1.2.2",
+      "version": "1.3.0",
       "entry": "Tool_CIPData.exe",
       "schedulable": false,
       "dev_only": false,
       "timeout_minutes": 30,
-      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/cip-data-v1.2.2/cip-data-1.2.2.zip",
-      "sha256": "fe4723d58a9520ca1c1718dfcff44163f94211c7830931177715a8d634ae690b",
-      "size": 48018029
+      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/cip-data-v1.3.0/cip-data-1.3.0.zip",
+      "sha256": "717fd640d25cafb1f12fb55917df7fc45087197267091953eb33351829cdd473",
+      "size": 48104566
     },
     {
       "id": "costcalc",
       "name": "成本计算与 ECO",
       "category": "gui",
-      "version": "0.2.3",
+      "version": "0.3.1",
       "entry": "Tool_CostCalc.exe",
       "schedulable": false,
       "dev_only": true,
       "timeout_minutes": 30,
-      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/costcalc-v0.2.3/costcalc-0.2.3.zip",
-      "sha256": "b7ccceddddc5fd219c65ac58c826336e27faa60fa85ba92fb20fbc5a0d9ada73",
-      "size": 13838393
+      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/costcalc-v0.3.1/costcalc-0.3.1.zip",
+      "sha256": "28a65c63a4c18b621513af03a1f1a455324111e2b4b88cb151ccb9eb9412e839",
+      "size": 13846030
     },
     {
       "id": "counter",
       "name": "计数器(官方样板)",
       "category": "gui",
-      "version": "1.7.1",
+      "version": "1.8.2",
       "entry": "Tool_Counter.exe",
       "schedulable": false,
       "dev_only": true,
       "timeout_minutes": 30,
-      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/counter-v1.7.1/counter-1.7.1.zip",
-      "sha256": "977c0f7fa962915da9a8dbc561a79b5be4ffc14e6e0cdbf86b65eb0c3ec68f7e",
-      "size": 13166430
+      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/counter-v1.8.2/counter-1.8.2.zip",
+      "sha256": "53b25842fac9ba4dbd182412a7965a8efb9c38ce61ca1b712b4d3246dd62c2f0",
+      "size": 14153550
     },
     {
       "id": "ehs-health-records",
       "name": "职业健康监护档案 · 一人一档",
       "category": "gui",
-      "version": "1.2.2",
+      "version": "1.3.1",
       "entry": "EHS_HealthRecords.exe",
       "schedulable": false,
       "dev_only": false,
       "timeout_minutes": 30,
-      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/ehs-health-records-v1.2.2/ehs-health-records-1.2.2.zip",
-      "sha256": "b5cf0a2c9b579fb3dfb4a41deb40013ce6628cf37f1ffd50dd760523fc1632c6",
-      "size": 17288542
+      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/ehs-health-records-v1.3.1/ehs-health-records-1.3.1.zip",
+      "sha256": "a3a5a52af9b9e8aea4f58ebf9fc48cf68dc2e51e67275c03e0640be975857e80",
+      "size": 17297361
     },
     {
       "id": "ledata",
       "name": "LE数据更新",
       "category": "etl",
-      "version": "0.3.1",
+      "version": "0.4.0",
       "entry": "ledata.exe",
       "schedulable": false,
       "dev_only": false,
       "timeout_minutes": 30,
-      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/ledata-v0.3.1/ledata-0.3.1.zip",
-      "sha256": "886763bb595c65424da774befa25c8b0231f5456900318a702593b0ca7eab7bc",
-      "size": 64403347
+      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/ledata-v0.4.0/ledata-0.4.0.zip",
+      "sha256": "915ea1431b91a2ea5ae231ca6ce8d063d443fb3e5243d755c9e52c8b52381ea3",
+      "size": 64410725
     },
     {
       "id": "mudata",
       "name": "MU数据更新",
       "category": "etl",
-      "version": "0.2.1",
+      "version": "0.3.2",
       "entry": "mudata.exe",
       "schedulable": false,
       "dev_only": false,
       "timeout_minutes": 30,
-      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/mudata-v0.2.1/mudata-0.2.1.zip",
-      "sha256": "48e7a00e0d2352c07728298a24b9621cddebbf39afa076559683479bc4978d15",
-      "size": 64321743
+      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/mudata-v0.3.2/mudata-0.3.2.zip",
+      "sha256": "20ac2665da9ad93e8a32166b2c05fd4712806873fa814e3848d1111e73c22626",
+      "size": 64347362
     },
     {
       "id": "pkg-sched",
       "name": "包装排产",
       "category": "gui",
-      "version": "0.73.0",
+      "version": "0.74.0",
       "entry": "Tool_Package_Scheduling.exe",
       "schedulable": false,
       "dev_only": false,
       "timeout_minutes": 30,
-      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/pkg-sched-v0.73.0/pkg-sched-0.73.0.zip",
-      "sha256": "08d943088d13a6f9c85a18b664a50967d7d918e67ab26be1e1084e07b6ff7fd7",
-      "size": 41714556
+      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/pkg-sched-v0.74.0/pkg-sched-0.74.0.zip",
+      "sha256": "997640349e7857e06a1d05c7a397cd3bfe3df5c21d8ecdc67318814144f08254",
+      "size": 41726403
     },
     {
       "id": "pqpr",
       "name": "机台需求与工序分析 (PQPR)",
       "category": "gui",
-      "version": "0.1.4",
+      "version": "0.2.0",
       "entry": "PQPR.exe",
       "schedulable": false,
       "dev_only": false,
       "timeout_minutes": 30,
-      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/pqpr-v0.1.4/pqpr-0.1.4.zip",
-      "sha256": "6eca9d2ccd9476f3264c008c1455b502523d3207060f4ddaebefb7933d7a8ca5",
-      "size": 37649940
+      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/pqpr-v0.2.0/pqpr-0.2.0.zip",
+      "sha256": "17f48df15aea97230349910c7fc47e5ced65529a1fa2923438e2b043302c9549",
+      "size": 37680936
     },
     {
       "id": "quote-history",
       "name": "报价历史",
       "category": "gui",
-      "version": "0.2.1",
+      "version": "0.3.0",
       "entry": "Tool_QuoteHistory.exe",
       "schedulable": false,
       "dev_only": true,
       "timeout_minutes": 30,
-      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/quote-history-v0.2.1/quote-history-0.2.1.zip",
-      "sha256": "a5187b88f36ca9ab5af807de19d487ea1c98f1aa7f35d7000e0692202f4ee0a9",
-      "size": 13765442
+      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/quote-history-v0.3.0/quote-history-0.3.0.zip",
+      "sha256": "6df60087a7d55b254763687f0bf5585b742e27f4faa9928be810ea15dc60befa",
+      "size": 13794283
     },
     {
       "id": "showcase",
       "name": "msui 全功能示例",
       "category": "gui",
-      "version": "0.1.1",
+      "version": "0.2.2",
       "entry": "Tool_Showcase.exe",
       "schedulable": false,
       "dev_only": true,
       "timeout_minutes": 30,
-      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/showcase-v0.1.1/showcase-0.1.1.zip",
-      "sha256": "1dff8c46addd5744e93d3d4ee57a8b8404016ca0297d6ed3ac9a584f9c9f15d4",
-      "size": 13448356
+      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/showcase-v0.2.2/showcase-0.2.2.zip",
+      "sha256": "93d60b623ca14fc6c88dd6f8672b6c7c55010b66f09dc3732416272d6deaecb4",
+      "size": 13481804
     },
     {
       "id": "smoke",
@@ -149,14 +149,14 @@
       "id": "time-flow",
       "name": "排产时间流 (TimeFlow)",
       "category": "gui",
-      "version": "1.1.2",
+      "version": "1.2.0",
       "entry": "Tool_TimeFlow.exe",
       "schedulable": false,
       "dev_only": false,
       "timeout_minutes": 30,
-      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/time-flow-v1.1.2/time-flow-1.1.2.zip",
-      "sha256": "60fcd1d0a9d08e38f17f3e8d41cae033673dfd77b569882261f1f5d5524068a2",
-      "size": 34667680
+      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/time-flow-v1.2.0/time-flow-1.2.0.zip",
+      "sha256": "ae85e3dd2984dbef985eba8aef1af427a4002d33688ec7eac2a74c72815e8002",
+      "size": 34683015
     }
   ],
   "testing_versions": []
