@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-09T08:58:21Z",
+  "generated_at": "2026-12-09T09:47:00Z",
   "tools": [
     {
       "id": "cip-data",
@@ -66,6 +66,19 @@
       "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/ledata-v0.5.1/ledata-0.5.1.zip",
       "sha256": "aec0fbdf5a0e31699331393f28c12cea10be87117017f8a8157fb9fd80a6258d",
       "size": 67965220
+    },
+    {
+      "id": "meeting-room",
+      "name": "会议室预订",
+      "category": "gui",
+      "version": "1.0.0",
+      "entry": "Tool_MeetingRoom.exe",
+      "schedulable": false,
+      "dev_only": false,
+      "timeout_minutes": 30,
+      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/meeting-room-v1.0.0/meeting-room-1.0.0.zip",
+      "sha256": "79fb3790d7439c54acc59bc660539a268b8397926c645548f043f8f625b6c4b3",
+      "size": 15039843
     },
     {
       "id": "mudata",
@@ -161,17 +174,17 @@
   ],
   "testing_versions": [
     {
-      "id": "meeting-room",
-      "name": "会议室预订",
+      "id": "pkg-sched",
+      "name": "包装排产",
       "category": "gui",
-      "version": "0.2.1",
-      "entry": "Tool_MeetingRoom.exe",
+      "version": "0.78.1",
+      "entry": "Tool_Package_Scheduling.exe",
       "schedulable": false,
-      "dev_only": true,
+      "dev_only": false,
       "timeout_minutes": 30,
-      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/meeting-room-v0.2.1/meeting-room-0.2.1.zip",
-      "sha256": "dc41b690299c8e52346a548c0b720fe9abc26bc009a5c6a7c91389aa89a83c17",
-      "size": 15038684
+      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/pkg-sched-v0.78.1/pkg-sched-0.78.1.zip",
+      "sha256": "1823120cd27228a82ea5bc21189ec6a09380f77ef3f88901e3448e24b391603c",
+      "size": 41863216
     }
   ]
 }
