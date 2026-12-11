@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-11T13:40:57Z",
+  "generated_at": "2026-12-11T13:41:33Z",
   "tools": [
     {
       "id": "cip-data",
@@ -162,14 +162,14 @@
       "id": "time-flow",
       "name": "排产时间流 (TimeFlow)",
       "category": "gui",
-      "version": "1.3.1",
+      "version": "1.4.0",
       "entry": "Tool_TimeFlow.exe",
       "schedulable": false,
       "dev_only": false,
       "timeout_minutes": 30,
-      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/time-flow-v1.3.1/time-flow-1.3.1.zip",
-      "sha256": "5b01fcd95e6bd932dddc810fd4cf20bc8897a1e7d8c3285e3e1300f6dc973bec",
-      "size": 34740026
+      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/time-flow-v1.4.0/time-flow-1.4.0.zip",
+      "sha256": "89b52160d63223d4b8fbbcbd550c7bd269c36641c911ebe13a3a9cf56de57d6d",
+      "size": 33586967
     }
   ],
   "testing_versions": [
@@ -198,19 +198,6 @@
       "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/mudata-v0.6.0/mudata-0.6.0.zip",
       "sha256": "19054b1732cab6f4f1557103d60a74889014145b70ff4c48bc221d7faacc26c2",
       "size": 66062386
-    },
-    {
-      "id": "time-flow",
-      "name": "排产时间流 (TimeFlow)",
-      "category": "gui",
-      "version": "1.4.0",
-      "entry": "Tool_TimeFlow.exe",
-      "schedulable": false,
-      "dev_only": false,
-      "timeout_minutes": 30,
-      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/time-flow-v1.4.0/time-flow-1.4.0.zip",
-      "sha256": "89b52160d63223d4b8fbbcbd550c7bd269c36641c911ebe13a3a9cf56de57d6d",
-      "size": 33586967
     }
   ]
 }
