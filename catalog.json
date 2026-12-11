@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-11T07:56:38Z",
+  "generated_at": "2026-12-11T10:24:30Z",
   "tools": [
     {
       "id": "cip-data",
@@ -172,5 +172,71 @@
       "size": 34740026
     }
   ],
-  "testing_versions": []
+  "testing_versions": [
+    {
+      "id": "ehs-health-records",
+      "name": "职业健康监护档案 · 一人一档",
+      "category": "gui",
+      "version": "1.6.0",
+      "entry": "EHS_HealthRecords.exe",
+      "schedulable": false,
+      "dev_only": false,
+      "timeout_minutes": 30,
+      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/ehs-health-records-v1.6.0/ehs-health-records-1.6.0.zip",
+      "sha256": "491aa9ce459d567946a596f77b8a747406e69aac7ac0d6f49678bfc19f0045ea",
+      "size": 16739433
+    },
+    {
+      "id": "ledata",
+      "name": "LE数据更新",
+      "category": "etl",
+      "version": "0.6.0",
+      "entry": "ledata.exe",
+      "schedulable": false,
+      "dev_only": false,
+      "timeout_minutes": 30,
+      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/ledata-v0.6.0/ledata-0.6.0.zip",
+      "sha256": "5e00b18e1e5d626142fd7892c4aaa91a38ff9d2db4661a517d8e74195277d9a3",
+      "size": 66085183
+    },
+    {
+      "id": "mudata",
+      "name": "MU数据更新",
+      "category": "etl",
+      "version": "0.6.0",
+      "entry": "mudata.exe",
+      "schedulable": false,
+      "dev_only": false,
+      "timeout_minutes": 30,
+      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/mudata-v0.6.0/mudata-0.6.0.zip",
+      "sha256": "19054b1732cab6f4f1557103d60a74889014145b70ff4c48bc221d7faacc26c2",
+      "size": 66062386
+    },
+    {
+      "id": "pqpr",
+      "name": "机台需求与工序分析 (PQPR)",
+      "category": "gui",
+      "version": "0.4.0",
+      "entry": "PQPR.exe",
+      "schedulable": false,
+      "dev_only": false,
+      "timeout_minutes": 30,
+      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/pqpr-v0.4.0/pqpr-0.4.0.zip",
+      "sha256": "0292fa17aa1fde8a5cbf09a5f0012d7af9f0451a9e07cca7b98d154f96b6467e",
+      "size": 40003728
+    },
+    {
+      "id": "time-flow",
+      "name": "排产时间流 (TimeFlow)",
+      "category": "gui",
+      "version": "1.4.0",
+      "entry": "Tool_TimeFlow.exe",
+      "schedulable": false,
+      "dev_only": false,
+      "timeout_minutes": 30,
+      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/time-flow-v1.4.0/time-flow-1.4.0.zip",
+      "sha256": "89b52160d63223d4b8fbbcbd550c7bd269c36641c911ebe13a3a9cf56de57d6d",
+      "size": 33586967
+    }
+  ]
 }
