@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-11T13:42:10Z",
+  "generated_at": "2026-12-11T13:42:46Z",
   "tools": [
     {
       "id": "cip-data",
@@ -84,14 +84,14 @@
       "id": "mudata",
       "name": "MU数据更新",
       "category": "etl",
-      "version": "0.4.1",
+      "version": "0.6.0",
       "entry": "mudata.exe",
       "schedulable": false,
       "dev_only": false,
       "timeout_minutes": 30,
-      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/mudata-v0.4.1/mudata-0.4.1.zip",
-      "sha256": "1e8bec095c14f6295726f75b2d65118fff1cc0a58832bc6d77742a620213426f",
-      "size": 67901324
+      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/mudata-v0.6.0/mudata-0.6.0.zip",
+      "sha256": "19054b1732cab6f4f1557103d60a74889014145b70ff4c48bc221d7faacc26c2",
+      "size": 66062386
     },
     {
       "id": "pkg-sched",
@@ -172,19 +172,5 @@
       "size": 33586967
     }
   ],
-  "testing_versions": [
-    {
-      "id": "mudata",
-      "name": "MU数据更新",
-      "category": "etl",
-      "version": "0.6.0",
-      "entry": "mudata.exe",
-      "schedulable": false,
-      "dev_only": false,
-      "timeout_minutes": 30,
-      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/mudata-v0.6.0/mudata-0.6.0.zip",
-      "sha256": "19054b1732cab6f4f1557103d60a74889014145b70ff4c48bc221d7faacc26c2",
-      "size": 66062386
-    }
-  ]
+  "testing_versions": []
 }
