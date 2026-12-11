@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-11T13:40:21Z",
+  "generated_at": "2026-12-11T13:40:57Z",
   "tools": [
     {
       "id": "cip-data",
@@ -45,14 +45,14 @@
       "id": "ehs-health-records",
       "name": "职业健康监护档案 · 一人一档",
       "category": "gui",
-      "version": "1.5.1",
+      "version": "1.6.0",
       "entry": "EHS_HealthRecords.exe",
       "schedulable": false,
       "dev_only": false,
       "timeout_minutes": 30,
-      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/ehs-health-records-v1.5.1/ehs-health-records-1.5.1.zip",
-      "sha256": "7d70933f9ad9fc99ad046a3aea15f0a3986c52229d122c4a4c82ddec46afc808",
-      "size": 16707898
+      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/ehs-health-records-v1.6.0/ehs-health-records-1.6.0.zip",
+      "sha256": "491aa9ce459d567946a596f77b8a747406e69aac7ac0d6f49678bfc19f0045ea",
+      "size": 16739433
     },
     {
       "id": "ledata",
@@ -173,19 +173,6 @@
     }
   ],
   "testing_versions": [
-    {
-      "id": "ehs-health-records",
-      "name": "职业健康监护档案 · 一人一档",
-      "category": "gui",
-      "version": "1.6.0",
-      "entry": "EHS_HealthRecords.exe",
-      "schedulable": false,
-      "dev_only": false,
-      "timeout_minutes": 30,
-      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/ehs-health-records-v1.6.0/ehs-health-records-1.6.0.zip",
-      "sha256": "491aa9ce459d567946a596f77b8a747406e69aac7ac0d6f49678bfc19f0045ea",
-      "size": 16739433
-    },
     {
       "id": "ledata",
       "name": "LE数据更新",
