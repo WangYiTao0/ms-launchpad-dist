@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-15T03:10:51Z",
+  "generated_at": "2026-12-15T03:14:00Z",
   "tools": [
     {
       "id": "cip-data",
@@ -97,14 +97,14 @@
       "id": "pkg-sched",
       "name": "包装排产",
       "category": "gui",
-      "version": "0.85.0",
+      "version": "0.86.0",
       "entry": "Tool_Package_Scheduling.exe",
       "schedulable": false,
       "dev_only": false,
       "timeout_minutes": 30,
-      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/pkg-sched-v0.85.0/pkg-sched-0.85.0.zip",
-      "sha256": "c528b219ea2ec425ac81aba5b3cc9783e6ad6dc6faf3970c720bd7f9624d0c32",
-      "size": 42364911
+      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/pkg-sched-v0.86.0/pkg-sched-0.86.0.zip",
+      "sha256": "c12afad9dded0cb173e9719fae07827bf2e8fc60868b1f24f9aa674ab1167010",
+      "size": 42363867
     },
     {
       "id": "pqpr",
@@ -172,19 +172,5 @@
       "size": 33586967
     }
   ],
-  "testing_versions": [
-    {
-      "id": "pkg-sched",
-      "name": "包装排产",
-      "category": "gui",
-      "version": "0.86.0",
-      "entry": "Tool_Package_Scheduling.exe",
-      "schedulable": false,
-      "dev_only": false,
-      "timeout_minutes": 30,
-      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/pkg-sched-v0.86.0/pkg-sched-0.86.0.zip",
-      "sha256": "c12afad9dded0cb173e9719fae07827bf2e8fc60868b1f24f9aa674ab1167010",
-      "size": 42363867
-    }
-  ]
+  "testing_versions": []
 }
