@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-15T00:59:41Z",
+  "generated_at": "2026-12-15T01:41:20Z",
   "tools": [
     {
       "id": "cip-data",
@@ -71,14 +71,14 @@
       "id": "meeting-room",
       "name": "会议室预订",
       "category": "gui",
-      "version": "1.0.0",
+      "version": "1.1.2",
       "entry": "Tool_MeetingRoom.exe",
       "schedulable": false,
       "dev_only": false,
       "timeout_minutes": 30,
-      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/meeting-room-v1.0.0/meeting-room-1.0.0.zip",
-      "sha256": "79fb3790d7439c54acc59bc660539a268b8397926c645548f043f8f625b6c4b3",
-      "size": 15039843
+      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/meeting-room-v1.1.2/meeting-room-1.1.2.zip",
+      "sha256": "ced692d5358ca7941461e99ae84ac42f57e1030e26c5e8a50e9d25d5562227d9",
+      "size": 14186129
     },
     {
       "id": "mudata",
