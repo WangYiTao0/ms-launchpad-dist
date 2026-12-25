@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-25T08:59:54Z",
+  "generated_at": "2026-12-25T12:09:52Z",
   "tools": [
     {
       "id": "cip-data",
@@ -187,5 +187,19 @@
       "size": 33586967
     }
   ],
-  "testing_versions": []
+  "testing_versions": [
+    {
+      "id": "cip-data",
+      "name": "CIP 数据工具（快照·ETL·体检）",
+      "category": "etl",
+      "version": "1.9.0-rc.4",
+      "entry": "Tool_CIPData.exe",
+      "schedulable": false,
+      "dev_only": false,
+      "timeout_minutes": 30,
+      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/cip-data-v1.9.0-rc.4/cip-data-1.9.0-rc.4.zip",
+      "sha256": "a490a5134f24c6af1812296e9c809e5f9f43c676a9adb230f7066070258be0c7",
+      "size": 51629096
+    }
+  ]
 }
