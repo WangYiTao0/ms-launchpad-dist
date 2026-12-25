@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-25T04:38:41Z",
+  "generated_at": "2026-12-25T05:39:53Z",
   "tools": [
     {
       "id": "cip-data",
@@ -125,14 +125,14 @@
       "id": "pqpr",
       "name": "机台需求与工序分析 (PQPR)",
       "category": "gui",
-      "version": "0.4.0",
+      "version": "0.5.1",
       "entry": "PQPR.exe",
       "schedulable": false,
       "dev_only": false,
       "timeout_minutes": 30,
-      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/pqpr-v0.4.0/pqpr-0.4.0.zip",
-      "sha256": "0292fa17aa1fde8a5cbf09a5f0012d7af9f0451a9e07cca7b98d154f96b6467e",
-      "size": 40003728
+      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/pqpr-v0.5.1/pqpr-0.5.1.zip",
+      "sha256": "d939af3a6bc2f4fe5caa00d2689170ddf2ccf4c056542a6fc5aa89ab32cc9404",
+      "size": 40056025
     },
     {
       "id": "quote-history",
@@ -187,19 +187,5 @@
       "size": 33586967
     }
   ],
-  "testing_versions": [
-    {
-      "id": "pqpr",
-      "name": "机台需求与工序分析 (PQPR)",
-      "category": "gui",
-      "version": "0.5.1",
-      "entry": "PQPR.exe",
-      "schedulable": false,
-      "dev_only": false,
-      "timeout_minutes": 30,
-      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/pqpr-v0.5.1/pqpr-0.5.1.zip",
-      "sha256": "d939af3a6bc2f4fe5caa00d2689170ddf2ccf4c056542a6fc5aa89ab32cc9404",
-      "size": 40056025
-    }
-  ]
+  "testing_versions": []
 }
