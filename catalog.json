@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-28T01:57:29Z",
+  "generated_at": "2026-12-28T03:54:53Z",
   "tools": [
     {
       "id": "cip-data",
       "name": "CIP 数据工具（快照·ETL·体检）",
       "category": "etl",
-      "version": "1.9.0",
+      "version": "1.9.1",
       "entry": "Tool_CIPData.exe",
       "schedulable": false,
       "dev_only": false,
       "timeout_minutes": 30,
-      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/cip-data-v1.9.0/cip-data-1.9.0.zip",
-      "sha256": "6e8302611c0b136bf25f010dce1ee69c4c0caf3cfcd7c7b09f3d20d40cd6b135",
-      "size": 51640320
+      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/cip-data-v1.9.1/cip-data-1.9.1.zip",
+      "sha256": "d6b8cbff8a8e090577e298bf3101221d8015ffa48fa783fe53682fd3df76f7f3",
+      "size": 51640584
     },
     {
       "id": "costcalc",
@@ -187,5 +187,19 @@
       "size": 33586967
     }
   ],
-  "testing_versions": []
+  "testing_versions": [
+    {
+      "id": "meeting-room",
+      "name": "会议室预订",
+      "category": "gui",
+      "version": "1.4.0-rc.1",
+      "entry": "MeetingRoom_Headless.exe",
+      "schedulable": false,
+      "dev_only": false,
+      "timeout_minutes": 30,
+      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/meeting-room-v1.4.0-rc.1/meeting-room-1.4.0-rc.1.zip",
+      "sha256": "f6fb7de07d3e437d1a75911715c8de19f4bfb3e2c1c6eb55a0bff1bf07be3677",
+      "size": 11588146
+    }
+  ]
 }
