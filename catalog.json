@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-29T05:42:33Z",
+  "generated_at": "2026-12-29T05:53:07Z",
   "tools": [
     {
       "id": "cip-data",
       "name": "CIP 数据工具（快照·ETL·体检）",
       "category": "etl",
-      "version": "1.11.1",
+      "version": "1.12.0",
       "entry": "Tool_CIPData.exe",
       "schedulable": false,
       "dev_only": false,
       "timeout_minutes": 30,
-      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/cip-data-v1.11.1/cip-data-1.11.1.zip",
-      "sha256": "36ec14a61e0e57cdd4c156da660a4069caaeaf40e0752a1fd1d17db30bcfa30c",
-      "size": 48430283
+      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/cip-data-v1.12.0/cip-data-1.12.0.zip",
+      "sha256": "b3c3e7d2f77b998cba6fd3c3b9bd0869a79723f15490ef43368c892a855e2b48",
+      "size": 48524720
     },
     {
       "id": "costcalc",
@@ -187,19 +187,5 @@
       "size": 33586967
     }
   ],
-  "testing_versions": [
-    {
-      "id": "cip-data",
-      "name": "CIP 数据工具（快照·ETL·体检）",
-      "category": "etl",
-      "version": "1.12.0",
-      "entry": "Tool_CIPData.exe",
-      "schedulable": false,
-      "dev_only": false,
-      "timeout_minutes": 30,
-      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/cip-data-v1.12.0/cip-data-1.12.0.zip",
-      "sha256": "b3c3e7d2f77b998cba6fd3c3b9bd0869a79723f15490ef43368c892a855e2b48",
-      "size": 48524720
-    }
-  ]
+  "testing_versions": []
 }
