@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-29T05:53:07Z",
+  "generated_at": "2026-12-29T07:16:55Z",
   "tools": [
     {
       "id": "cip-data",
@@ -187,5 +187,73 @@
       "size": 33586967
     }
   ],
-  "testing_versions": []
+  "testing_versions": [
+    {
+      "id": "cip-data",
+      "name": "CIP 数据工具（快照·ETL·体检）",
+      "category": "etl",
+      "version": "1.13.0",
+      "entry": "Tool_CIPData.exe",
+      "schedulable": false,
+      "dev_only": false,
+      "timeout_minutes": 30,
+      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/cip-data-v1.13.0/cip-data-1.13.0.zip",
+      "sha256": "f068805a5daf7bf3309590bdf7cacd3df134d94e81fce0c1b9f5038097740a6b",
+      "size": 48621413
+    },
+    {
+      "id": "counter",
+      "name": "计数器(官方样板)",
+      "category": "gui",
+      "version": "2.0.0",
+      "entry": "Counter_Headless.exe",
+      "schedulable": false,
+      "dev_only": true,
+      "timeout_minutes": 30,
+      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/counter-v2.0.0/counter-2.0.0.zip",
+      "sha256": "5531c32746edda38f6751692a0a25fc452be1e3dcc8e5dbb36f710b4cf61696a",
+      "size": 8505522
+    },
+    {
+      "id": "ehs-health-records",
+      "name": "职业健康监护档案 · 一人一档",
+      "category": "gui",
+      "version": "1.7.0-rc.1",
+      "entry": "EHS_HealthRecords.exe",
+      "schedulable": false,
+      "dev_only": false,
+      "timeout_minutes": 30,
+      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/ehs-health-records-v1.7.0-rc.1/ehs-health-records-1.7.0-rc.1.zip",
+      "sha256": "89bdb69edf2e89236e80b3c2c450ebce91497e4a139e435ecbcc8f461f0a0929",
+      "size": 15375246
+    },
+    {
+      "id": "file-sync",
+      "name": "文件定时同步",
+      "category": "scheduled",
+      "version": "0.3.0-rc.1",
+      "entry": "Tool_FileSync.exe",
+      "schedulable": true,
+      "dev_only": false,
+      "timeout_minutes": 30,
+      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/file-sync-v0.3.0-rc.1/file-sync-0.3.0-rc.1.zip",
+      "sha256": "70ae4df244f76ca9fa338bf0c28b1c60bc7934add80e82dcce46754c97731793",
+      "size": 9886905,
+      "description": "按灵活筛选规则定时将目录 A 文件复制或移动到目录 B",
+      "release_notes": "界面 1 屏大瘦身：主屏直达筛选与实时目标文件预览，支持固定重命名与 Excel 自动解除只读"
+    },
+    {
+      "id": "pqpr",
+      "name": "机台需求与工序分析 (PQPR)",
+      "category": "gui",
+      "version": "0.6.0-rc.1",
+      "entry": "PQPR.exe",
+      "schedulable": false,
+      "dev_only": false,
+      "timeout_minutes": 30,
+      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/pqpr-v0.6.0-rc.1/pqpr-0.6.0-rc.1.zip",
+      "sha256": "765905a3df8963f4cce33d2c077941483a16f4b8527c770288bfdd46e1626c35",
+      "size": 33139160
+    }
+  ]
 }
