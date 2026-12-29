@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-29T07:25:57Z",
+  "generated_at": "2026-12-29T07:58:16Z",
   "tools": [
     {
       "id": "cip-data",
@@ -177,14 +177,14 @@
       "id": "time-flow",
       "name": "排产时间流 (TimeFlow)",
       "category": "gui",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "entry": "Tool_TimeFlow.exe",
       "schedulable": false,
       "dev_only": false,
       "timeout_minutes": 30,
-      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/time-flow-v1.4.0/time-flow-1.4.0.zip",
-      "sha256": "89b52160d63223d4b8fbbcbd550c7bd269c36641c911ebe13a3a9cf56de57d6d",
-      "size": 33586967
+      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/time-flow-v1.5.0/time-flow-1.5.0.zip",
+      "sha256": "a95329ec64902bdb1b46a7861c76bc3f1a77ddb8f4d486c32007cfeabfcfee51",
+      "size": 30604190
     }
   ],
   "testing_versions": [
@@ -241,19 +241,6 @@
       "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/pqpr-v0.6.0-rc.1/pqpr-0.6.0-rc.1.zip",
       "sha256": "765905a3df8963f4cce33d2c077941483a16f4b8527c770288bfdd46e1626c35",
       "size": 33139160
-    },
-    {
-      "id": "time-flow",
-      "name": "排产时间流 (TimeFlow)",
-      "category": "gui",
-      "version": "1.5.0-rc.1",
-      "entry": "Tool_TimeFlow.exe",
-      "schedulable": false,
-      "dev_only": false,
-      "timeout_minutes": 30,
-      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/time-flow-v1.5.0-rc.1/time-flow-1.5.0-rc.1.zip",
-      "sha256": "29aa2e992bf0d18fa977d3c4fbf825884f731f2b2e7bf583e56a0074d84f9096",
-      "size": 30603774
     }
   ]
 }
