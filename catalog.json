@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-29T07:17:33Z",
+  "generated_at": "2026-12-29T07:21:58Z",
   "tools": [
     {
       "id": "cip-data",
@@ -32,14 +32,14 @@
       "id": "counter",
       "name": "计数器(官方样板)",
       "category": "gui",
-      "version": "1.9.2",
-      "entry": "Tool_Counter.exe",
+      "version": "2.0.0",
+      "entry": "Counter_Headless.exe",
       "schedulable": false,
       "dev_only": true,
       "timeout_minutes": 30,
-      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/counter-v1.9.2/counter-1.9.2.zip",
-      "sha256": "3ffca023a10c0c5c73f63207a2721c5f95ab2ad2a6a2d833471ab17c82be316d",
-      "size": 14250464
+      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/counter-v2.0.0/counter-2.0.0.zip",
+      "sha256": "5531c32746edda38f6751692a0a25fc452be1e3dcc8e5dbb36f710b4cf61696a",
+      "size": 8505522
     },
     {
       "id": "ehs-health-records",
@@ -200,19 +200,6 @@
       "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/cip-data-v1.13.0/cip-data-1.13.0.zip",
       "sha256": "f068805a5daf7bf3309590bdf7cacd3df134d94e81fce0c1b9f5038097740a6b",
       "size": 48621413
-    },
-    {
-      "id": "counter",
-      "name": "计数器(官方样板)",
-      "category": "gui",
-      "version": "2.0.0",
-      "entry": "Counter_Headless.exe",
-      "schedulable": false,
-      "dev_only": true,
-      "timeout_minutes": 30,
-      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/counter-v2.0.0/counter-2.0.0.zip",
-      "sha256": "5531c32746edda38f6751692a0a25fc452be1e3dcc8e5dbb36f710b4cf61696a",
-      "size": 8505522
     },
     {
       "id": "ehs-health-records",
