@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-29T07:21:58Z",
+  "generated_at": "2026-12-29T07:25:57Z",
   "tools": [
     {
       "id": "cip-data",
@@ -241,6 +241,19 @@
       "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/pqpr-v0.6.0-rc.1/pqpr-0.6.0-rc.1.zip",
       "sha256": "765905a3df8963f4cce33d2c077941483a16f4b8527c770288bfdd46e1626c35",
       "size": 33139160
+    },
+    {
+      "id": "time-flow",
+      "name": "排产时间流 (TimeFlow)",
+      "category": "gui",
+      "version": "1.5.0-rc.1",
+      "entry": "Tool_TimeFlow.exe",
+      "schedulable": false,
+      "dev_only": false,
+      "timeout_minutes": 30,
+      "asset": "https://github.com/WangYiTao0/ms-launchpad-dist/releases/download/time-flow-v1.5.0-rc.1/time-flow-1.5.0-rc.1.zip",
+      "sha256": "29aa2e992bf0d18fa977d3c4fbf825884f731f2b2e7bf583e56a0074d84f9096",
+      "size": 30603774
     }
   ]
 }
